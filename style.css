@@ -693,6 +693,48 @@ body {
     font-size: 13px;
     color: #64748b;
 }
+/* Заглушка на странице Школа */
+.dev-card {
+    max-width: 650px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 48px 36px;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.05);
+    text-align: center;
+}
+
+.dev-card h1 {
+    font-size: 36px;
+    color: #0f172a;
+    margin-bottom: 16px;
+}
+
+.dev-card p {
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.dev-btn {
+    display: inline-block;
+    margin-top: 12px;
+    background: #0284c7;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.dev-btn:hover {
+    background: #0369a1;
+}
+
 /* Адаптив для планшетов и смартфонов */
 @media (max-width: 850px) {
     /* Шапка и меню */
