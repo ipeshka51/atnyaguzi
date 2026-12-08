@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Предложка — Деревня Атнягузи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">Атнягузи</a>
+            <nav class="nav">
+                <a href="index.html#history">История</a>
+                <a href="tradici.html">Традиции</a>
+                <a href="school.html">Школа</a>
+                <a href="places.html">Места</a>
+                <a href="predlozhka.html">Предложка</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="suggest-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Обратная связь</span>
+                <h2>Предложить идею или фото</h2>
+                <p class="section-desc">Знаешь интересную историю о деревне, выпускниках школы или хочешь поделиться архивными кадрами? Напиши сюда — сообщение сразу придёт автору сайта.</p>
+            </div>
+
+            <div class="suggest-card">
+                <form id="suggest-form">
+                    <div class="form-group">
+                        <label>Как тебя зовут?</label>
+                        <input type="text" name="name" placeholder="Например: Ильназ" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>В какой раздел добавить?</label>
+                        <select name="category">
+                            <option value="История">История деревни</option>
+                            <option value="Традиции">Традиции и праздники</option>
+                            <option value="Школа">Школа и выпускники</option>
+                            <option value="Места">Места и фото</option>
+                            <option value="Другое">Другое</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Текст предложения или ссылка на фото / ВК</label>
+                        <textarea name="message" rows="5" placeholder="Напиши текст, историю или оставь ссылку, чтобы мы могли связаться..." required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Прикрепить фото (если есть)</label>
+<input type="file" name="photo" id="photo-input" accept="image/*" class="file-input">
+                <img id="photo-preview" class="photo-preview" alt="Предпросмотр фото">
+        
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submit-btn">Отправить в Telegram</button>
+                    <p class="form-status" id="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="footer-logo">Атнягузи</a>
+                <p>Октябрьский округ, Пермский край</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#history">История</a>
+                <a href="tradici.html">Традиции</a>
+                <a href="school.html">Школа</a>
+                <a href="places.html">Места</a>
+                <a href="predlozhka.html">Предложка</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>© 2026 Деревня Атнягузи. Все права защищены.</span>
+            <span>Сделано с душой о родном крае</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
